@@ -1,5 +1,5 @@
 # ChatTime — static edition
-
+https://aminanoor-ship-it.github.io/chattime-static/
 A front-end-only version of ChatTime that can be hosted on S3, CloudFront or any static host.
 There is **no server and no database**: the app's "backend" (the REST API and the Socket.IO events)
 runs inside the visitor's browser and saves to IndexedDB.
